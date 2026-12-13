@@ -1,0 +1,10 @@
+{
+  "name": "unfold-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UNFOLD: a cinematic story puzzle game about finding home.",
+  "scripts": {
+    "dev": "npx serve public",
+    "start": "npx serve public"
+  }
+}
